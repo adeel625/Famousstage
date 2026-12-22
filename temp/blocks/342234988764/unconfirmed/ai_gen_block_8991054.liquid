@@ -1,6 +1,127 @@
+{% doc %}
+  @prompt
+    Create a compact homepage section for Famous Stages titled 'What Are You Planning?' Match the current theme’s colors and typography. Intro: 'You know what you want to create. We’ll help you work out the truss pieces.' Use four editable cards: 'Stages, Churches & Entertainment' with 'Truss setups for churches, theaters, bands, DJs, and nightclubs.'; 'Trade Show Booths & Displays' with 'Trussing for exhibit booths, retail displays, and corporate events.'; 'Venues & Outdoor Events' with 'Truss setups for stadiums, arenas, rodeos, and chili cookoffs.'; 'Race Start & Finish Lines' with 'Truss structures for marathon and race-event start and finish lines.' Below the cards show 'Not sure where to start? Call our national sales team for free planning help and a proposed setup drawing.' Add a prominent 'Talk About Your Project' button calling 281-880-9922 and display that number. Do not make the individual cards link to invented pages. Make every card title and description editable, with optional image pickers left empty and no empty image space or placeholder pictures when no image is selected. Use four columns on wide screens, two on tablets, and one on phones, with accessible readable text and comfortable spacing. No construction or residential roof-truss messaging, structural certification claims, or guaranteed turnaround claims. Make phone number, copy, colors, and spacing editable. Intended position is below the existing Truss call process section; preserve existing homepage sections.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-planning-{{ ai_gen_id }} {
+    display: block;
+    width: {{ block.settings.desktop_width_percent }}%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: {{ block.settings.vertical_spacing }}px {{ block.settings.horizontal_spacing }}px;
+    background: {{ block.settings.background_color }};
+    color: {{ block.settings.text_color }};
+    font-family: {{ settings.typo_primary_font.family }}, sans-serif;
+  }
+  .ai-planning-{{ ai_gen_id }} *,
+  .ai-planning-{{ ai_gen_id }} *::before,
+  .ai-planning-{{ ai_gen_id }} *::after { box-sizing: border-box; }
+  .ai-planning-{{ ai_gen_id }}__inner { max-width: 1280px; margin: 0 auto; }
+  .ai-planning-{{ ai_gen_id }}__heading { margin: 0 0 8px; color: {{ block.settings.heading_color }}; font-family: {{ settings.typo_heading_font.family }}, sans-serif; font-size: clamp(26px, 3vw, 38px); line-height: 1.15; }
+  .ai-planning-{{ ai_gen_id }}__intro { margin: 0 0 26px; font-size: 17px; line-height: 1.55; }
+  .ai-planning-{{ ai_gen_id }}__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: {{ block.settings.card_gap }}px; }
+  .ai-planning-{{ ai_gen_id }}__card { min-width: 0; overflow: hidden; border: 1px solid {{ block.settings.border_color }}; border-radius: {{ block.settings.card_radius }}px; background: {{ block.settings.card_color }}; }
+  .ai-planning-{{ ai_gen_id }}__image { display: block; width: 100%; height: 150px; object-fit: cover; }
+  .ai-planning-{{ ai_gen_id }}__body { padding: 20px; }
+  .ai-planning-{{ ai_gen_id }}__title { margin: 0 0 8px; color: {{ block.settings.heading_color }}; font-family: {{ settings.typo_heading_font.family }}, sans-serif; font-size: 20px; line-height: 1.25; }
+  .ai-planning-{{ ai_gen_id }}__description { margin: 0; font-size: 15px; line-height: 1.55; }
+  .ai-planning-{{ ai_gen_id }}__cta { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin-top: 24px; padding: 20px 24px; background: {{ block.settings.callout_color }}; border-radius: {{ block.settings.card_radius }}px; }
+  .ai-planning-{{ ai_gen_id }}__callout-copy { margin: 0; font-size: 16px; line-height: 1.55; }
+  .ai-planning-{{ ai_gen_id }}__callout-copy strong { color: {{ block.settings.heading_color }}; }
+  .ai-planning-{{ ai_gen_id }}__actions { display: flex; flex: 0 0 auto; flex-direction: column; align-items: center; gap: 8px; }
+  .ai-planning-{{ ai_gen_id }}__button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 22px; border-radius: 4px; background: {{ block.settings.button_color }}; color: {{ block.settings.button_text_color }}; font-size: 16px; font-weight: 700; line-height: 1.25; text-align: center; text-decoration: none; }
+  .ai-planning-{{ ai_gen_id }}__button:hover { background: {{ block.settings.button_hover_color }}; color: {{ block.settings.button_hover_text_color }}; }
+  .ai-planning-{{ ai_gen_id }}__button:focus-visible { outline: 3px solid {{ block.settings.heading_color }}; outline-offset: 3px; }
+  .ai-planning-{{ ai_gen_id }}__phone { color: {{ block.settings.text_color }}; font-size: 16px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  @media screen and (max-width: 989px) { .ai-planning-{{ ai_gen_id }}__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media screen and (max-width: 600px) {
+    .ai-planning-{{ ai_gen_id }} { padding: {{ block.settings.mobile_spacing }}px 16px; }
+    .ai-planning-{{ ai_gen_id }}__grid { grid-template-columns: 1fr; }
+    .ai-planning-{{ ai_gen_id }}__cta { align-items: stretch; flex-direction: column; padding: 18px; }
+    .ai-planning-{{ ai_gen_id }}__actions { align-items: stretch; }
+  }
+{% endstyle %}
+
+<div class="ai-planning-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-planning-{{ ai_gen_id }}__inner">
+    <h2 class="ai-planning-{{ ai_gen_id }}__heading">{{ block.settings.heading | escape }}</h2>
+    <p class="ai-planning-{{ ai_gen_id }}__intro">{{ block.settings.intro | escape }}</p>
+    <div class="ai-planning-{{ ai_gen_id }}__grid">
+      {% for i in (1..4) %}
+        {% assign title_key = 'card_' | append: i | append: '_title' %}
+        {% assign description_key = 'card_' | append: i | append: '_description' %}
+        {% assign image_key = 'card_' | append: i | append: '_image' %}
+        {% assign card_title = block.settings[title_key] %}
+        {% assign card_description = block.settings[description_key] %}
+        {% assign card_image = block.settings[image_key] %}
+        <article class="ai-planning-{{ ai_gen_id }}__card">
+          {% if card_image != blank %}
+            <img class="ai-planning-{{ ai_gen_id }}__image" src="{{ card_image | image_url: width: 900 }}" alt="{{ card_image.alt | default: card_title | escape }}" loading="lazy" width="{{ card_image.width }}" height="{{ card_image.height }}">
+          {% endif %}
+          <div class="ai-planning-{{ ai_gen_id }}__body">
+            <h3 class="ai-planning-{{ ai_gen_id }}__title">{{ card_title | escape }}</h3>
+            <p class="ai-planning-{{ ai_gen_id }}__description">{{ card_description | escape }}</p>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+    <div class="ai-planning-{{ ai_gen_id }}__cta">
+      <p class="ai-planning-{{ ai_gen_id }}__callout-copy"><strong>{{ block.settings.callout_lead | escape }}</strong> {{ block.settings.callout_text | escape }}</p>
+      <div class="ai-planning-{{ ai_gen_id }}__actions">
+        <a class="ai-planning-{{ ai_gen_id }}__button" href="tel:{{ block.settings.phone_number | remove: ' ' | remove: '-' | remove: '(' | remove: ')' | escape }}">{{ block.settings.button_label | escape }}</a>
+        <a class="ai-planning-{{ ai_gen_id }}__phone" href="tel:{{ block.settings.phone_number | remove: ' ' | remove: '-' | remove: '(' | remove: ')' | escape }}">{{ block.settings.phone_number | escape }}</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 {% schema %}
- {
-   "name": "AI_Block",
-   "tag": "shopify-ai-generated-block"
- }
+{
+  "name": "Planning cards",
+  "settings": [
+    { "type": "header", "content": "Content" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "What Are You Planning?" },
+    { "type": "text", "id": "intro", "label": "Intro", "default": "You know what you want to create. We’ll help you work out the truss pieces." },
+    { "type": "text", "id": "card_1_title", "label": "Card 1 title", "default": "Stages, Churches & Entertainment" },
+    { "type": "textarea", "id": "card_1_description", "label": "Card 1 description", "default": "Truss setups for churches, theaters, bands, DJs, and nightclubs." },
+    { "type": "image_picker", "id": "card_1_image", "label": "Card 1 image" },
+    { "type": "text", "id": "card_2_title", "label": "Card 2 title", "default": "Trade Show Booths & Displays" },
+    { "type": "textarea", "id": "card_2_description", "label": "Card 2 description", "default": "Trussing for exhibit booths, retail displays, and corporate events." },
+    { "type": "image_picker", "id": "card_2_image", "label": "Card 2 image" },
+    { "type": "text", "id": "card_3_title", "label": "Card 3 title", "default": "Venues & Outdoor Events" },
+    { "type": "textarea", "id": "card_3_description", "label": "Card 3 description", "default": "Truss setups for stadiums, arenas, rodeos, and chili cookoffs." },
+    { "type": "image_picker", "id": "card_3_image", "label": "Card 3 image" },
+    { "type": "text", "id": "card_4_title", "label": "Card 4 title", "default": "Race Start & Finish Lines" },
+    { "type": "textarea", "id": "card_4_description", "label": "Card 4 description", "default": "Truss structures for marathon and race-event start and finish lines." },
+    { "type": "image_picker", "id": "card_4_image", "label": "Card 4 image" },
+    { "type": "text", "id": "callout_lead", "label": "Callout lead", "default": "Not sure where to start?" },
+    { "type": "text", "id": "callout_text", "label": "Callout text", "default": "Call our national sales team for free planning help and a proposed setup drawing." },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Talk About Your Project" },
+    { "type": "text", "id": "phone_number", "label": "Phone number", "default": "281-880-9922" },
+    { "type": "header", "content": "Colors and spacing" },
+    { "type": "range", "id": "desktop_width_percent", "label": "Desktop width", "min": 50, "max": 100, "step": 5, "unit": "%", "default": 100 },
+    { "type": "color", "id": "background_color", "label": "Background", "default": "#ffffff" },
+    { "type": "color", "id": "card_color", "label": "Card background", "default": "#ffffff" },
+    { "type": "color", "id": "callout_color", "label": "Callout background", "default": "#f1f2f3" },
+    { "type": "color", "id": "heading_color", "label": "Headings", "default": "#030303" },
+    { "type": "color", "id": "text_color", "label": "Text", "default": "#303030" },
+    { "type": "color", "id": "border_color", "label": "Card border", "default": "#eaeaea" },
+    { "type": "color", "id": "button_color", "label": "Button background", "default": "#0069cc" },
+    { "type": "color", "id": "button_text_color", "label": "Button text", "default": "#ffffff" },
+    { "type": "color", "id": "button_hover_color", "label": "Button hover background", "default": "#030303" },
+    { "type": "color", "id": "button_hover_text_color", "label": "Button hover text", "default": "#ffffff" },
+    { "type": "range", "id": "vertical_spacing", "label": "Vertical spacing", "min": 10, "max": 80, "step": 5, "unit": "px", "default": 35 },
+    { "type": "range", "id": "horizontal_spacing", "label": "Horizontal spacing", "min": 10, "max": 60, "step": 5, "unit": "px", "default": 25 },
+    { "type": "range", "id": "mobile_spacing", "label": "Mobile spacing", "min": 10, "max": 40, "step": 5, "unit": "px", "default": 20 },
+    { "type": "range", "id": "card_gap", "label": "Card gap", "min": 8, "max": 32, "step": 4, "unit": "px", "default": 16 },
+    { "type": "range", "id": "card_radius", "label": "Corner radius", "min": 0, "max": 20, "step": 2, "unit": "px", "default": 6 }
+  ],
+  "presets": [
+    { "name": "Planning cards" }
+  ],
+  "tag": null,
+  "class": "planning-cards-block"
+}
 {% endschema %}
