@@ -86,6 +86,51 @@
       ],
       "settings": {}
     },
+    "1797908139df8ec09a": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_8991054_CDUHip": {
+          "type": "ai_gen_block_8991054",
+          "settings": {
+            "heading": "What Are You Planning?",
+            "intro": "You know what you want to create. We’ll help you work out the truss pieces.",
+            "card_1_title": "Stages, Churches & Entertainment",
+            "card_1_description": "Truss setups for churches, theaters, bands, DJs, and nightclubs.",
+            "card_2_title": "Trade Show Booths & Displays",
+            "card_2_description": "Trussing for exhibit booths, retail displays, and corporate events.",
+            "card_3_title": "Venues & Outdoor Events",
+            "card_3_description": "Truss setups for stadiums, arenas, rodeos, and chili cookoffs.",
+            "card_4_title": "Race Start & Finish Lines",
+            "card_4_description": "Truss structures for marathon and race-event start and finish lines.",
+            "callout_lead": "Not sure where to start?",
+            "callout_text": "Call our national sales team for free planning help and a proposed setup drawing.",
+            "button_label": "Talk About Your Project",
+            "phone_number": "281-880-9922",
+            "desktop_width_percent": 100,
+            "background_color": "#ffffff",
+            "card_color": "#ffffff",
+            "callout_color": "#f1f2f3",
+            "heading_color": "#030303",
+            "text_color": "#303030",
+            "border_color": "#eaeaea",
+            "button_color": "#0069cc",
+            "button_text_color": "#ffffff",
+            "button_hover_color": "#030303",
+            "button_hover_text_color": "#ffffff",
+            "vertical_spacing": 35,
+            "horizontal_spacing": 25,
+            "mobile_spacing": 20,
+            "card_gap": 16,
+            "card_radius": 6
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_8991054_CDUHip"
+      ],
+      "settings": {}
+    },
     "slideshow": {
       "type": "slideshow",
       "blocks": {
@@ -232,8 +277,8 @@
     "separator_2": {
       "type": "separator",
       "settings": {
-        "margin_top": "margin-top",
-        "margin_bottom": "margin-bottom",
+        "margin_top": "margin-top-50",
+        "margin_bottom": "margin-bottom-50",
         "show_line": false,
         "line_color": "",
         "width": "medium",
@@ -277,8 +322,8 @@
     "separator_3": {
       "type": "separator",
       "settings": {
-        "margin_top": "margin-top",
-        "margin_bottom": "margin-bottom",
+        "margin_top": "margin-top-50",
+        "margin_bottom": "margin-bottom-50",
         "show_line": false,
         "line_color": "",
         "width": "medium",
@@ -852,51 +897,6 @@
         "width": "medium",
         "line_thickness": "1px"
       }
-    },
-    "1797908139df8ec09a": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_8991054_CDUHip": {
-          "type": "ai_gen_block_8991054",
-          "settings": {
-            "heading": "What Are You Planning?",
-            "intro": "You know what you want to create. We’ll help you work out the truss pieces.",
-            "card_1_title": "Stages, Churches & Entertainment",
-            "card_1_description": "Truss setups for churches, theaters, bands, DJs, and nightclubs.",
-            "card_2_title": "Trade Show Booths & Displays",
-            "card_2_description": "Trussing for exhibit booths, retail displays, and corporate events.",
-            "card_3_title": "Venues & Outdoor Events",
-            "card_3_description": "Truss setups for stadiums, arenas, rodeos, and chili cookoffs.",
-            "card_4_title": "Race Start & Finish Lines",
-            "card_4_description": "Truss structures for marathon and race-event start and finish lines.",
-            "callout_lead": "Not sure where to start?",
-            "callout_text": "Call our national sales team for free planning help and a proposed setup drawing.",
-            "button_label": "Talk About Your Project",
-            "phone_number": "281-880-9922",
-            "desktop_width_percent": 100,
-            "background_color": "#ffffff",
-            "card_color": "#ffffff",
-            "callout_color": "#f1f2f3",
-            "heading_color": "#030303",
-            "text_color": "#303030",
-            "border_color": "#eaeaea",
-            "button_color": "#0069cc",
-            "button_text_color": "#ffffff",
-            "button_hover_color": "#030303",
-            "button_hover_text_color": "#ffffff",
-            "vertical_spacing": 35,
-            "horizontal_spacing": 25,
-            "mobile_spacing": 20,
-            "card_gap": 16,
-            "card_radius": 6
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_8991054_CDUHip"
-      ],
-      "settings": {}
     }
   },
   "order": [
