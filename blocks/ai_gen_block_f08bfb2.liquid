@@ -1,0 +1,204 @@
+{% doc %}
+  @prompt
+    Create a compact homepage section matching this theme called 'From Your Idea to a Clear Truss Plan'. Show two editable image pickers side by side on desktop and stacked on mobile, preserving complete drawings on white backgrounds without cropping. First image label 'Phone-call sketch', second 'CAD layout after customer approval'. Heading and labels editable. Body: 'Talk through your project with our team. We sketch your proposed layout during the conversation, work through revisions with you, then create a CAD drawing after you approve the layout. Planning and drawings are free.' Small editable note: 'Layout-planning examples, not certified engineering drawings.' Use public Shopify Files images fs-planning-sketch.png (https://cdn.shopify.com/s/files/1/0648/3669/8332/files/fs-planning-sketch.png?v=1797908944) and fs-planning-cad.png (https://cdn.shopify.com/s/files/1/0648/3669/8332/files/fs-planning-cad.png?v=1797908944) as initial images if supported. Keep image pickers available for changing them. Place after What Are You Planning? project cards. Avoid extra decorative elements, guaranteed turnaround, structural approval claims or new phone numbers.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-truss-plan-{{ ai_gen_id }} {
+    display: block;
+    width: {{ block.settings.desktop_width_percent }}%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 28px 20px;
+    background: #ffffff;
+    color: #303030;
+    font-family: inherit;
+  }
+  .ai-truss-plan-{{ ai_gen_id }}__inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .ai-truss-plan-{{ ai_gen_id }}__heading {
+    margin: 0 0 10px;
+    color: #030303;
+    font-family: inherit;
+    font-size: 28px;
+    line-height: 1.2;
+    text-align: center;
+  }
+  .ai-truss-plan-{{ ai_gen_id }}__body {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    font-size: 15px;
+    line-height: 1.5;
+    text-align: center;
+  }
+  .ai-truss-plan-{{ ai_gen_id }}__images {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .ai-truss-plan-{{ ai_gen_id }}__figure {
+    margin: 0;
+  }
+  .ai-truss-plan-{{ ai_gen_id }}__label {
+    display: block;
+    margin: 0 0 8px;
+    color: #030303;
+    font-size: 15px;
+    font-weight: 600;
+  }
+  .ai-truss-plan-{{ ai_gen_id }}__image-frame {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 180px;
+    background: #ffffff;
+    border: 1px solid #eaeaea;
+  }
+  .ai-truss-plan-{{ ai_gen_id }}__image-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+  .ai-truss-plan-{{ ai_gen_id }}__placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 180px;
+    padding: 18px;
+    color: #696969;
+    text-align: center;
+  }
+  .ai-truss-plan-{{ ai_gen_id }}__placeholder svg {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    height: 150px;
+    fill: #f1f2f3;
+  }
+  .ai-truss-plan-{{ ai_gen_id }}__note {
+    margin: 12px 0 0;
+    color: #696969;
+    font-size: 12px;
+    line-height: 1.4;
+    text-align: center;
+  }
+  @media screen and (max-width: 749px) {
+    .ai-truss-plan-{{ ai_gen_id }} {
+      padding: 22px 16px;
+    }
+    .ai-truss-plan-{{ ai_gen_id }}__heading {
+      font-size: 24px;
+    }
+    .ai-truss-plan-{{ ai_gen_id }}__images {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+  }
+{% endstyle %}
+
+<div class="ai-truss-plan-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-truss-plan-{{ ai_gen_id }}__inner">
+    {% if block.settings.heading != blank %}
+      <h2 class="ai-truss-plan-{{ ai_gen_id }}__heading">{{ block.settings.heading | escape }}</h2>
+    {% endif %}
+    {% if block.settings.body != blank %}
+      <div class="ai-truss-plan-{{ ai_gen_id }}__body">{{ block.settings.body | escape | newline_to_br }}</div>
+    {% endif %}
+    <div class="ai-truss-plan-{{ ai_gen_id }}__images">
+      <figure class="ai-truss-plan-{{ ai_gen_id }}__figure">
+        <figcaption class="ai-truss-plan-{{ ai_gen_id }}__label">{{ block.settings.label_one | escape }}</figcaption>
+        <div class="ai-truss-plan-{{ ai_gen_id }}__image-frame">
+          {% if block.settings.image_one != blank %}
+            <img src="{{ block.settings.image_one | image_url: width: 1200 }}" alt="{{ block.settings.label_one | escape }}" loading="lazy" width="{{ block.settings.image_one.width }}" height="{{ block.settings.image_one.height }}">
+          {% else %}
+            <img src="https://cdn.shopify.com/s/files/1/0648/3669/8332/files/fs-planning-sketch.png?v=1797908944" alt="{{ block.settings.label_one | escape }}" loading="lazy">
+          {% endif %}
+        </div>
+      </figure>
+      <figure class="ai-truss-plan-{{ ai_gen_id }}__figure">
+        <figcaption class="ai-truss-plan-{{ ai_gen_id }}__label">{{ block.settings.label_two | escape }}</figcaption>
+        <div class="ai-truss-plan-{{ ai_gen_id }}__image-frame">
+          {% if block.settings.image_two != blank %}
+            <img src="{{ block.settings.image_two | image_url: width: 1200 }}" alt="{{ block.settings.label_two | escape }}" loading="lazy" width="{{ block.settings.image_two.width }}" height="{{ block.settings.image_two.height }}">
+          {% else %}
+            <img src="https://cdn.shopify.com/s/files/1/0648/3669/8332/files/fs-planning-cad.png?v=1797908944" alt="{{ block.settings.label_two | escape }}" loading="lazy">
+          {% endif %}
+        </div>
+      </figure>
+    </div>
+    {% if block.settings.note != blank %}
+      <p class="ai-truss-plan-{{ ai_gen_id }}__note">{{ block.settings.note | escape }}</p>
+    {% endif %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Idea to truss plan",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "From Your Idea to a Clear Truss Plan"
+    },
+    {
+      "type": "textarea",
+      "id": "body",
+      "label": "Body text",
+      "default": "Talk through your project with our team. We sketch your proposed layout during the conversation, work through revisions with you, then create a CAD drawing after you approve the layout. Planning and drawings are free."
+    },
+    {
+      "type": "text",
+      "id": "label_one",
+      "label": "First image label",
+      "default": "Phone-call sketch"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_one",
+      "label": "First image"
+    },
+    {
+      "type": "text",
+      "id": "label_two",
+      "label": "Second image label",
+      "default": "CAD layout after customer approval"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_two",
+      "label": "Second image"
+    },
+    {
+      "type": "text",
+      "id": "note",
+      "label": "Small note",
+      "default": "Layout-planning examples, not certified engineering drawings."
+    },
+    {
+      "type": "range",
+      "id": "desktop_width_percent",
+      "label": "Desktop width",
+      "min": 50,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 100
+    }
+  ],
+  "presets": [
+    {
+      "name": "Idea to truss plan"
+    }
+  ],
+  "tag": null
+}
+{% endschema %}

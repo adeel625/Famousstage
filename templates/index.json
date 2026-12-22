@@ -903,12 +903,34 @@
         "width": "medium",
         "line_thickness": "1px"
       }
+    },
+    "1797909239aac89e59": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_f08bfb2_izjfmM": {
+          "type": "ai_gen_block_f08bfb2",
+          "settings": {
+            "heading": "From Your Idea to a Clear Truss Plan",
+            "body": "Talk through your project with our team. We sketch your proposed layout during the conversation, work through revisions with you, then create a CAD drawing after you approve the layout. Planning and drawings are free.",
+            "label_one": "Phone-call sketch",
+            "label_two": "CAD layout after customer approval",
+            "note": "Layout-planning examples, not certified engineering drawings.",
+            "desktop_width_percent": 100
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_f08bfb2_izjfmM"
+      ],
+      "settings": {}
     }
   },
   "order": [
     "image_with_text_7PNeHC",
     "17979071049b7e9be3",
     "1797908139df8ec09a",
+    "1797909239aac89e59",
     "slideshow",
     "separator_i89rNR",
     "rich_text_EPK6j7",
