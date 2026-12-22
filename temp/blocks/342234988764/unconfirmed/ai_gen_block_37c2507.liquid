@@ -1,6 +1,104 @@
+{% doc %}
+  @prompt
+    Create a homepage section for Famous Stages, matching the current theme's colors and typography, to place directly below the opening hero. Heading: 'Not Sure What Truss You Need? Start With a Call.' Intro: 'You don’t need a parts list or truss experience. Tell our national sales team what you’re planning, and we’ll help you work through the pieces.' Make the primary action a prominent 'Call a Truss Expert' button calling 281-880-9922, and display the phone number clearly for desktop visitors. Include an editable three-step process: 'Tell Us Your Plan' — 'A quick call, usually about five minutes, helps us understand where and how you’ll use your truss.'; 'Review Your Free Drawing' — 'We can typically send a proposed setup drawing within about 30 minutes.'; 'Tell Us What to Change' — 'Review the drawing and text your sales representative your approval or requested changes before ordering.' Closing reassurance: 'No planning fee. No drawing fee. You pay for the truss you buy.' Do not describe the drawing as certified engineering, promise guaranteed response times, or add a text-message button because a textable number has not been confirmed. Focus on stage, lighting, event, trade show and display trussing, not building or roof construction. Use a clean compact layout with three steps in a row on desktop and stacked on mobile, readable text, accessible contrast, and a generously sized call button. Make all wording, the phone number, colors and spacing editable.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-truss-help-{{ ai_gen_id }} {
+    display: block;
+    width: {{ block.settings.desktop_width_percent }}%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: {{ block.settings.vertical_spacing }}px {{ block.settings.horizontal_spacing }}px;
+    background: {{ block.settings.background_color }};
+    color: {{ block.settings.text_color }};
+    font-family: {{ settings.typo_primary_font.family | default: 'Arial, sans-serif' }};
+    font-size: {{ settings.typo_primary_font_size | default: 14 }}px;
+    line-height: {{ settings.typo_primary_line_height | default: '1.5' }};
+  }
+  .ai-truss-help-{{ ai_gen_id }} *, .ai-truss-help-{{ ai_gen_id }} *::before, .ai-truss-help-{{ ai_gen_id }} *::after { box-sizing: border-box; }
+  .ai-truss-help__inner-{{ ai_gen_id }} { max-width: 1180px; margin: 0 auto; }
+  .ai-truss-help__heading-{{ ai_gen_id }} { margin: 0 0 10px; color: {{ block.settings.heading_color }}; font-family: {{ settings.typo_heading_font.family | default: 'Arial, sans-serif' }}; font-size: clamp(26px, 3.2vw, 38px); line-height: 1.15; }
+  .ai-truss-help__intro-{{ ai_gen_id }} { max-width: 790px; margin: 0 0 22px; }
+  .ai-truss-help__action-row-{{ ai_gen_id }} { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 28px; }
+  .ai-truss-help__button-{{ ai_gen_id }} { display: inline-flex; min-height: 58px; align-items: center; justify-content: center; padding: 15px 28px; border-radius: {{ block.settings.button_radius }}px; background: {{ block.settings.button_color }}; color: {{ block.settings.button_text_color }}; font-weight: 700; font-size: 18px; line-height: 1.2; text-decoration: none; text-align: center; }
+  .ai-truss-help__button-{{ ai_gen_id }}:hover { background: {{ block.settings.button_hover_color }}; color: {{ block.settings.button_hover_text_color }}; }
+  .ai-truss-help__button-{{ ai_gen_id }}:focus-visible, .ai-truss-help__phone-{{ ai_gen_id }}:focus-visible { outline: 3px solid {{ block.settings.heading_color }}; outline-offset: 3px; }
+  .ai-truss-help__phone-{{ ai_gen_id }} { color: {{ block.settings.heading_color }}; font-size: 20px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  .ai-truss-help__steps-{{ ai_gen_id }} { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .ai-truss-help__step-{{ ai_gen_id }} { padding: 18px; border: 1px solid {{ block.settings.border_color }}; border-radius: 8px; background: {{ block.settings.card_color }}; }
+  .ai-truss-help__step-title-{{ ai_gen_id }} { display: flex; align-items: flex-start; gap: 10px; margin: 0 0 8px; color: {{ block.settings.heading_color }}; font-size: 18px; line-height: 1.3; font-weight: 700; }
+  .ai-truss-help__number-{{ ai_gen_id }} { flex: 0 0 28px; width: 28px; height: 28px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: {{ block.settings.number_color }}; color: {{ block.settings.number_text_color }}; font-size: 14px; }
+  .ai-truss-help__step-copy-{{ ai_gen_id }} { margin: 0; }
+  .ai-truss-help__closing-{{ ai_gen_id }} { margin: 20px 0 0; color: {{ block.settings.heading_color }}; font-weight: 700; }
+  @media screen and (max-width: 749px) {
+    .ai-truss-help-{{ ai_gen_id }} { width: 100%; padding: {{ block.settings.mobile_spacing }}px; }
+    .ai-truss-help__steps-{{ ai_gen_id }} { grid-template-columns: 1fr; gap: 12px; }
+    .ai-truss-help__action-row-{{ ai_gen_id }} { align-items: stretch; flex-direction: column; gap: 12px; }
+    .ai-truss-help__button-{{ ai_gen_id }} { width: 100%; }
+    .ai-truss-help__phone-{{ ai_gen_id }} { text-align: center; }
+  }
+{% endstyle %}
+
+<div class="ai-truss-help-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-truss-help__inner-{{ ai_gen_id }}">
+    <h2 class="ai-truss-help__heading-{{ ai_gen_id }}">{{ block.settings.heading | escape }}</h2>
+    <div class="ai-truss-help__intro-{{ ai_gen_id }}">{{ block.settings.intro | escape }}</div>
+    <div class="ai-truss-help__action-row-{{ ai_gen_id }}">
+      <a class="ai-truss-help__button-{{ ai_gen_id }}" href="tel:{{ block.settings.phone_number | remove: ' ' | remove: '-' | remove: '(' | remove: ')' | remove: '.' | escape }}">{{ block.settings.button_label | escape }}</a>
+      <a class="ai-truss-help__phone-{{ ai_gen_id }}" href="tel:{{ block.settings.phone_number | remove: ' ' | remove: '-' | remove: '(' | remove: ')' | remove: '.' | escape }}">{{ block.settings.phone_number | escape }}</a>
+    </div>
+    <div class="ai-truss-help__steps-{{ ai_gen_id }}">
+      {% for i in (1..3) %}
+        {% assign title_key = 'step_' | append: i | append: '_title' %}
+        {% assign copy_key = 'step_' | append: i | append: '_copy' %}
+        <article class="ai-truss-help__step-{{ ai_gen_id }}">
+          <h3 class="ai-truss-help__step-title-{{ ai_gen_id }}"><span class="ai-truss-help__number-{{ ai_gen_id }}" aria-hidden="true">{{ i }}</span>{{ block.settings[title_key] | escape }}</h3>
+          <p class="ai-truss-help__step-copy-{{ ai_gen_id }}">{{ block.settings[copy_key] | escape }}</p>
+        </article>
+      {% endfor %}
+    </div>
+    <p class="ai-truss-help__closing-{{ ai_gen_id }}">{{ block.settings.closing | escape }}</p>
+  </div>
+</div>
+
 {% schema %}
- {
-   "name": "AI_Block",
-   "tag": "shopify-ai-generated-block"
- }
+{
+  "name": "Truss call process",
+  "tag": null,
+  "settings": [
+    {"type":"header","content":"Content"},
+    {"type":"text","id":"heading","label":"Heading","default":"Not Sure What Truss You Need? Start With a Call."},
+    {"type":"textarea","id":"intro","label":"Intro","default":"You don’t need a parts list or truss experience. Tell our national sales team what you’re planning, and we’ll help you work through the pieces."},
+    {"type":"text","id":"button_label","label":"Button label","default":"Call a Truss Expert"},
+    {"type":"text","id":"phone_number","label":"Phone number","default":"281-880-9922"},
+    {"type":"text","id":"step_1_title","label":"Step 1 title","default":"Tell Us Your Plan"},
+    {"type":"textarea","id":"step_1_copy","label":"Step 1 description","default":"A quick call, usually about five minutes, helps us understand where and how you’ll use your truss."},
+    {"type":"text","id":"step_2_title","label":"Step 2 title","default":"Review Your Free Drawing"},
+    {"type":"textarea","id":"step_2_copy","label":"Step 2 description","default":"We can typically send a proposed setup drawing within about 30 minutes."},
+    {"type":"text","id":"step_3_title","label":"Step 3 title","default":"Tell Us What to Change"},
+    {"type":"textarea","id":"step_3_copy","label":"Step 3 description","default":"Review the drawing and text your sales representative your approval or requested changes before ordering."},
+    {"type":"text","id":"closing","label":"Closing reassurance","default":"No planning fee. No drawing fee. You pay for the truss you buy."},
+    {"type":"header","content":"Colors"},
+    {"type":"color","id":"background_color","label":"Background","default":"#FFFFFF"},
+    {"type":"color","id":"card_color","label":"Step cards","default":"#F1F2F3"},
+    {"type":"color","id":"heading_color","label":"Headings","default":"#030303"},
+    {"type":"color","id":"text_color","label":"Body text","default":"#303030"},
+    {"type":"color","id":"border_color","label":"Card border","default":"#E1E2E3"},
+    {"type":"color","id":"number_color","label":"Step number background","default":"#0069CC"},
+    {"type":"color","id":"number_text_color","label":"Step number text","default":"#FFFFFF"},
+    {"type":"color","id":"button_color","label":"Button background","default":"#0069CC"},
+    {"type":"color","id":"button_text_color","label":"Button text","default":"#FFFFFF"},
+    {"type":"color","id":"button_hover_color","label":"Button hover background","default":"#030303"},
+    {"type":"color","id":"button_hover_text_color","label":"Button hover text","default":"#FFFFFF"},
+    {"type":"header","content":"Spacing and layout"},
+    {"type":"range","id":"desktop_width_percent","label":"Desktop width","min":50,"max":100,"step":5,"unit":"%","default":100},
+    {"type":"range","id":"vertical_spacing","label":"Vertical spacing","min":10,"max":60,"step":5,"unit":"px","default":30},
+    {"type":"range","id":"horizontal_spacing","label":"Horizontal spacing","min":10,"max":60,"step":5,"unit":"px","default":30},
+    {"type":"range","id":"mobile_spacing","label":"Mobile spacing","min":10,"max":40,"step":5,"unit":"px","default":20},
+    {"type":"range","id":"button_radius","label":"Button corner radius","min":0,"max":20,"step":2,"unit":"px","default":4}
+  ],
+  "presets": [{"name":"Truss call process"}]
+}
 {% endschema %}
