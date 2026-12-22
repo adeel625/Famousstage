@@ -809,10 +809,53 @@
         "width": "medium",
         "line_thickness": "1px"
       }
+    },
+    "17979071049b7e9be3": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_37c2507_Y67mYW": {
+          "type": "ai_gen_block_37c2507",
+          "settings": {
+            "heading": "Not Sure What Truss You Need? Start With a Call.",
+            "intro": "You don’t need a parts list or truss experience. Tell our national sales team what you’re planning, and we’ll help you work through the pieces.",
+            "button_label": "Call a Truss Expert",
+            "phone_number": "281-880-9922",
+            "step_1_title": "Tell Us Your Plan",
+            "step_1_copy": "A quick call, usually about five minutes, helps us understand where and how you’ll use your truss.",
+            "step_2_title": "Review Your Free Drawing",
+            "step_2_copy": "We can typically send a proposed setup drawing within about 30 minutes.",
+            "step_3_title": "Tell Us What to Change",
+            "step_3_copy": "Review the drawing and text your sales representative your approval or requested changes before ordering.",
+            "closing": "No planning fee. No drawing fee. You pay for the truss you buy.",
+            "background_color": "#FFFFFF",
+            "card_color": "#F1F2F3",
+            "heading_color": "#030303",
+            "text_color": "#303030",
+            "border_color": "#E1E2E3",
+            "number_color": "#0069CC",
+            "number_text_color": "#FFFFFF",
+            "button_color": "#0069CC",
+            "button_text_color": "#FFFFFF",
+            "button_hover_color": "#030303",
+            "button_hover_text_color": "#FFFFFF",
+            "desktop_width_percent": 100,
+            "vertical_spacing": 30,
+            "horizontal_spacing": 30,
+            "mobile_spacing": 20,
+            "button_radius": 4
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_37c2507_Y67mYW"
+      ],
+      "settings": {}
     }
   },
   "order": [
     "image_with_text_7PNeHC",
+    "17979071049b7e9be3",
     "slideshow",
     "separator_i89rNR",
     "rich_text_EPK6j7",
