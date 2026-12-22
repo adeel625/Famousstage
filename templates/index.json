@@ -17,10 +17,10 @@
         "width": "column-max",
         "layout": "right",
         "image_first": true,
-        "heading": "Global Truss & Stage Truss  Sold Factory-Direct by Famous Stages",
-        "text": "<p>We sell and ship stage truss, portable stages, ADJ video walls, and ground support systems to event production companies, DJs, churches, and tour producers nationwide.<br/><br/></p>",
-        "button_label": "Buy Now",
-        "button_link": "shopify://collections",
+        "heading": "Global Truss & Stage Truss for Events, Venues & Displays",
+        "text": "<p>Not sure what truss you need? You don’t have to figure it out alone.</p><p>Tell our national sales team what you’re planning. We’ll ask the right questions, help identify the pieces you need, and send you a proposed setup drawing to review. There’s no charge for the planning or drawing. You pay for the truss you buy.</p>",
+        "button_label": "Shop Global Truss",
+        "button_link": "shopify://pages/global-truss",
         "text_alignment": "left",
         "heading_size": 2.5,
         "heading_bottom_margin": 15,
@@ -103,7 +103,7 @@
           "type": "text",
           "settings": {
             "title": "",
-            "text": "<h2><strong>📦 $499 MAX FREIGHT FOR TRUSS 📦</strong></h2><h2></h2>",
+            "text": "<h2><strong>Truss freight capped at $499 within the continental United States.</strong></h2>",
             "alignment": "center",
             "color": "#2a2b2b"
           }
@@ -205,8 +205,8 @@
         "width": "column-max",
         "layout": "left",
         "image_first": true,
-        "heading": "About Famous Stages",
-        "text": "<p>Famous Stages is the U.S. distributor for the entire Global Truss catalog, the largest in the world for global trussing, stage truss and aluminum truss systems in the U.S. We are available to your concert tour producers, churches, DJs, trade show exhibitors and production companies across the Continental United States. </p><p>Each order is serviced by an individual support person to an order, not a call center, so you get someone who knows what they're talking about and understands truss structure, staging and rigging. Freight is locked at $499 anywhere in the continental U.S. (Alaska and Hawaii aren't serviced at this time). </p>",
+        "heading": "You Bring the Idea. We Help Work Out the Pieces.",
+        "text": "<p>Not sure what pieces you need? You don’t need a parts list before calling. Our knowledgeable national team will ask about your plans, help identify the components, and send you a proposed setup drawing to review. Planning and drawing help are free; you pay for the truss you buy.</p><p>Truss freight is capped at $499 within the continental United States.</p>",
         "button_label": "",
         "button_link": "shopify://collections/predesigned-systems-1",
         "text_alignment": "left",
@@ -246,12 +246,12 @@
     "featured-collection-1": {
       "type": "featured-collection",
       "settings": {
-        "title": "Global Truss",
+        "title": "Know What You Need? Shop Global Truss",
         "description": "<p>Since its founding in 2001, Global Truss has established itself as a leading global manufacturer of high-quality aluminum truss systems for the event and entertainment industry.<br/><br/></p>",
         "heading_color": "#000000",
         "description_color": "#666666",
-        "button_label": "View All",
-        "button_link": "",
+        "button_label": "Shop Global Truss",
+        "button_link": "shopify://pages/global-truss",
         "button_border_radius": 30,
         "button_padding": 12,
         "button_font_size": 16,
@@ -395,29 +395,29 @@
         "faq_item_XEqnqN": {
           "type": "faq_item",
           "settings": {
-            "question": "What's the difference between box truss and triangle truss?",
-            "answer": "<p>Box truss (F34) is a 4-point system built for balanced, heavier loads the standard choice for stages and trade show booths. Triangle truss (F33) is a lighter 3-point system, easier to handle, and common for DJ booths and smaller arches where weight is the priority over maximum load.<br/><br/></p>"
+            "question": "Is planning and a proposed setup drawing included?",
+            "answer": "<p>Yes. There is no charge for planning help or the proposed drawing. You pay for the truss you purchase.</p>"
           }
         },
         "faq_item_WN6CDr": {
           "type": "faq_item",
           "settings": {
-            "question": "Is the box truss TUV-certified?",
-            "answer": "<p>Yes the Global Truss box truss sections sold by Famous Stages are listed as TUV-certified, meaning they've been independently tested against a recognized structural safety standard for load-bearing truss.<br/><br/></p>"
+            "question": "Can I review the drawing and request changes?",
+            "answer": "<p>Yes. Review the proposed setup drawing and text your revisions to the team so they can update the proposal.</p>"
           }
         },
         "faq_item_7YCYjH": {
           "type": "faq_item",
           "settings": {
-            "question": "How much does shipping cost on a Global Truss order?",
-            "answer": "<p>Freight on Global Truss orders is currently capped at $499 maximum, with delivery available anywhere in the continental United States.<br/><br/></p>"
+            "question": "How much does truss freight cost?",
+            "answer": "<p>Truss freight is capped at a maximum of $499 within the continental United States.</p>"
           }
         },
         "faq_item_aXP9Ax": {
           "type": "faq_item",
           "settings": {
-            "question": "Does Famous Stages offer financing?",
-            "answer": "<p>Yes. Payment plans are available on truss, staging, and video wall packages so the full cost doesn't have to be paid upfront.<br/><br/></p>"
+            "question": "Can I shop online if I already know what I need?",
+            "answer": "<p>Yes. Experienced buyers can browse the Global Truss products and categories online. If you would like help planning a setup, our team is available by phone.</p>"
           }
         },
         "faq_item_hiUpBb": {
@@ -430,8 +430,8 @@
         "faq_item_NEEXbz": {
           "type": "faq_item",
           "settings": {
-            "question": "What size box truss do I need?",
-            "answer": "<p>Global Truss box truss (F34): The most popular 4 point system for stages, booths and lighting rigs. Lighter 3 point system, suitable for smaller spans where weight is more important than maximum load, such as a DJ booth or goal-post arches (F33). Actual load capacity varies based on the span length and support spacing that a rep can configure a run to your specific footprint.<br/><br/></p>"
+            "question": "Do I need to know which truss pieces I need before calling?",
+            "answer": "<p>No. Tell us what you’re planning and how you intend to use it. Our knowledgeable team can help identify the components and share a proposed setup drawing for you to review. This is planning assistance, not certified engineering.</p>"
           }
         }
       },
@@ -445,8 +445,8 @@
       ],
       "name": "FAQ Section",
       "settings": {
-        "heading": "Frequently Asked Questions",
-        "subheading": "Everything you need to know, all in one place. Explore our FAQs for clear answers about shopping, delivery, payments, returns, and customer support to ensure a smooth shopping experience.",
+        "heading": "Questions About Planning Your Truss Setup?",
+        "subheading": "Our national team can help you work out what you need, whether you’re just getting started or already know what to buy.",
         "heading_alignment": "center",
         "heading_size": 36,
         "subheading_size": 18,
@@ -586,8 +586,8 @@
       "disabled": true,
       "name": "Testimonials Carousel",
       "settings": {
-        "heading": "What Our Customers Say",
-        "subheading": "Real reviews from real customers who love our products",
+        "heading": "Customer Reviews",
+        "subheading": "",
         "heading_alignment": "center",
         "heading_size": 36,
         "subheading_size": 18,
@@ -721,10 +721,11 @@
         "testimonial_DK83qT",
         "testimonial_VX7cFr"
       ],
+      "disabled": true,
       "name": "Testimonials Grid",
       "settings": {
-        "heading": "What Our Customers Say",
-        "subheading": "Real reviews from real customers who love our products",
+        "heading": "Customer Reviews",
+        "subheading": "",
         "heading_alignment": "center",
         "heading_size": 36,
         "subheading_size": 18,
