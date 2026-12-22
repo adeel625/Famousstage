@@ -270,6 +270,7 @@
         "image-3",
         "55fd52b4-111c-44fe-91d7-a144281bcb44"
       ],
+      "disabled": true,
       "settings": {
         "title": "",
         "width": "column-max",
