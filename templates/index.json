@@ -434,6 +434,7 @@
     },
     "featured-collection-2": {
       "type": "featured-collection",
+      "disabled": true,
       "settings": {
         "title": "Adj Video Walls",
         "description": "<p>ADJ video wall products for event and venue applications.</p>",
