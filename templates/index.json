@@ -44,6 +44,48 @@
         "small_mobile_heading_size": 1.5
       }
     },
+    "17979071049b7e9be3": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_37c2507_Y67mYW": {
+          "type": "ai_gen_block_37c2507",
+          "settings": {
+            "heading": "Not Sure What Truss You Need? Start With a Call.",
+            "intro": "You don’t need a parts list or truss experience. Tell our national sales team what you’re planning, and we’ll help you work through the pieces.",
+            "button_label": "Call a Truss Expert",
+            "phone_number": "281-880-9922",
+            "step_1_title": "Tell Us Your Plan",
+            "step_1_copy": "A quick call, usually about five minutes, helps us understand where and how you’ll use your truss.",
+            "step_2_title": "Review Your Free Drawing",
+            "step_2_copy": "We can typically send a proposed setup drawing within about 30 minutes.",
+            "step_3_title": "Tell Us What to Change",
+            "step_3_copy": "Review the drawing and text your sales representative your approval or requested changes before ordering.",
+            "closing": "No planning fee. No drawing fee. You pay for the truss you buy.",
+            "background_color": "#FFFFFF",
+            "card_color": "#F1F2F3",
+            "heading_color": "#030303",
+            "text_color": "#303030",
+            "border_color": "#E1E2E3",
+            "number_color": "#0069CC",
+            "number_text_color": "#FFFFFF",
+            "button_color": "#0069CC",
+            "button_text_color": "#FFFFFF",
+            "button_hover_color": "#030303",
+            "button_hover_text_color": "#FFFFFF",
+            "desktop_width_percent": 100,
+            "vertical_spacing": 30,
+            "horizontal_spacing": 30,
+            "mobile_spacing": 20,
+            "button_radius": 4
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_37c2507_Y67mYW"
+      ],
+      "settings": {}
+    },
     "slideshow": {
       "type": "slideshow",
       "blocks": {
@@ -206,22 +248,22 @@
         "layout": "left",
         "image_first": true,
         "heading": "You Bring the Idea. We Help Work Out the Pieces.",
-        "text": "<p>Not sure what pieces you need? You don’t need a parts list before calling. Our knowledgeable national team will ask about your plans, help identify the components, and send you a proposed setup drawing to review. Planning and drawing help are free; you pay for the truss you buy.</p><p>Truss freight is capped at $499 within the continental United States.</p>",
+        "text": "<p>Our knowledgeable team helps identify the truss components for your plans—no parts list needed. Get a proposed setup drawing to review, with text revisions welcome. Planning and drawings are free; you pay for the truss you buy.</p><p>Truss freight is capped at a maximum of $499 within the continental United States.</p>",
         "button_label": "",
         "button_link": "shopify://collections/predesigned-systems-1",
         "text_alignment": "left",
         "heading_size": 2.5,
         "heading_bottom_margin": 15,
         "image_border_radius": 20,
-        "desktop_padding_left": 60,
+        "desktop_padding_left": 20,
         "desktop_padding_right": 0,
         "tablet_padding_left": 40,
-        "tablet_padding_right": 40,
+        "tablet_padding_right": 20,
         "tablet_heading_size": 2.2,
         "mobile_padding_left": 20,
         "mobile_padding_right": 20,
-        "mobile_padding_top": 30,
-        "mobile_padding_bottom": 30,
+        "mobile_padding_top": 10,
+        "mobile_padding_bottom": 10,
         "mobile_padding_top_mobile": 20,
         "mobile_heading_size": 1.8,
         "mobile_heading_bottom_margin": 10,
@@ -247,7 +289,7 @@
       "type": "featured-collection",
       "settings": {
         "title": "Know What You Need? Shop Global Truss",
-        "description": "<p>Since its founding in 2001, Global Truss has established itself as a leading global manufacturer of high-quality aluminum truss systems for the event and entertainment industry.<br/><br/></p>",
+        "description": "<p>Global Truss aluminum truss systems for the event and entertainment industry.</p>",
         "heading_color": "#000000",
         "description_color": "#666666",
         "button_label": "Shop Global Truss",
@@ -268,7 +310,7 @@
         "mobile_button_border_radius": 24,
         "mobile_button_padding": 10,
         "mobile_button_font_size": 14,
-        "width": "column-max",
+        "width": "width-100",
         "collection": "global-truss-global-truss",
         "products_per_row": 4,
         "product_rows": 1,
@@ -295,6 +337,7 @@
     },
     "image_with_text_iXgR3J": {
       "type": "image-with-text",
+      "disabled": true,
       "name": "Image with Text",
       "settings": {
         "image": "shopify://shop_images/Famous_Stages_Collection_900x_6b298658-de4b-4c71-82de-e42864f5cc58.webp",
@@ -302,7 +345,7 @@
         "layout": "right",
         "image_first": true,
         "heading": "Why Choose Famous Stages",
-        "text": "<p>No one wants the hassle of equipping an event, but Famous Stages makes it simple. You don't have to pay the full amount upfront we offer financing on truss, staging, and video wall packages. Freight and shipping on Global Truss and staging orders to the continental U.S. are negotiated and kept low. There's no generic call center every order has its own rep who knows this equipment from quote to delivery. We supply stage truss, aluminum truss systems, portable stages, and ground support systems to churches and production companies throughout the continental United States (Alaska and Hawaii aren't serviced at this time). <br/><br/></p>",
+        "text": "<p>No one wants the hassle of equipping an event. Our team can help you work through the pieces and offer financing on truss, staging, and video wall packages. We supply stage truss, aluminum truss systems, portable stages, and ground support systems across the continental United States.</p>",
         "button_label": "",
         "button_link": "",
         "text_alignment": "left",
@@ -343,7 +386,7 @@
       "type": "featured-collection",
       "settings": {
         "title": "Adj Video Walls",
-        "description": "<p>ADJ has established itself as a prominent player in the professional LED video wall market, offering a comprehensive range of modular panel systems designed for applications ranging from concert touring and rental to permanent installation in churches, nightclubs, and corporate venues<br/><br/></p>",
+        "description": "<p>ADJ video wall products for event and venue applications.</p>",
         "heading_color": "#000000",
         "description_color": "#666666",
         "button_label": "View All",
@@ -364,7 +407,7 @@
         "mobile_button_border_radius": 24,
         "mobile_button_padding": 10,
         "mobile_button_font_size": 14,
-        "width": "column-max",
+        "width": "width-100",
         "collection": "adj-video-walls",
         "products_per_row": 4,
         "product_rows": 1,
@@ -809,48 +852,6 @@
         "width": "medium",
         "line_thickness": "1px"
       }
-    },
-    "17979071049b7e9be3": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_37c2507_Y67mYW": {
-          "type": "ai_gen_block_37c2507",
-          "settings": {
-            "heading": "Not Sure What Truss You Need? Start With a Call.",
-            "intro": "You don’t need a parts list or truss experience. Tell our national sales team what you’re planning, and we’ll help you work through the pieces.",
-            "button_label": "Call a Truss Expert",
-            "phone_number": "281-880-9922",
-            "step_1_title": "Tell Us Your Plan",
-            "step_1_copy": "A quick call, usually about five minutes, helps us understand where and how you’ll use your truss.",
-            "step_2_title": "Review Your Free Drawing",
-            "step_2_copy": "We can typically send a proposed setup drawing within about 30 minutes.",
-            "step_3_title": "Tell Us What to Change",
-            "step_3_copy": "Review the drawing and text your sales representative your approval or requested changes before ordering.",
-            "closing": "No planning fee. No drawing fee. You pay for the truss you buy.",
-            "background_color": "#FFFFFF",
-            "card_color": "#F1F2F3",
-            "heading_color": "#030303",
-            "text_color": "#303030",
-            "border_color": "#E1E2E3",
-            "number_color": "#0069CC",
-            "number_text_color": "#FFFFFF",
-            "button_color": "#0069CC",
-            "button_text_color": "#FFFFFF",
-            "button_hover_color": "#030303",
-            "button_hover_text_color": "#FFFFFF",
-            "desktop_width_percent": 100,
-            "vertical_spacing": 30,
-            "horizontal_spacing": 30,
-            "mobile_spacing": 20,
-            "button_radius": 4
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_37c2507_Y67mYW"
-      ],
-      "settings": {}
     }
   },
   "order": [
