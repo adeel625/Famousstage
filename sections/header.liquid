@@ -933,7 +933,7 @@
           {% endif %}
         </div>
         <div class="shop-identity-tagline">
-          <h1 class="visually-hidden">{{ shop.name }}</h1>
+<span class="visually-hidden">{{ shop.name }}</span>
 
           <a href="{{ routes.root_url }}" class="site-header__logo-image{% if section.settings.align_logo == 'center' %} site-header__logo-image--centered{% endif %}">
             {% capture image_size %}{{ section.settings.logo_max_width | escape }}{% endcapture %}
